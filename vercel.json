@@ -1,0 +1,14 @@
+{
+  "version": 2,
+  "builds": [
+    { "src": "reply.js", "use": "@vercel/node" },
+    { "src": "index.html", "use": "@vercel/static" },
+    { "src": "styles.css", "use": "@vercel/static" },
+    { "src": "app.js", "use": "@vercel/static" },
+    { "src": "portrait-data.js", "use": "@vercel/static" }
+  ],
+  "routes": [
+    { "src": "/api/reply", "dest": "/reply.js" },
+    { "src": "/(.*)", "dest": "/$1" }
+  ]
+}
