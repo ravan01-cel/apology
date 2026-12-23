@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>For You — Every Bit of Me Is Sorry</title>
+  <meta name="description" content="An honest apology, written in every 0 and 1." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <canvas id="ambient-bg" aria-hidden="true"></canvas>
+
+  <main class="page">
+    <!-- ACT 1: HERO & BINARY PORTRAIT -->
+    <section class="hero" id="top">
+      <div class="hero-copy">
+        <p class="eyebrow" aria-label="Binary for I'm sorry">
+          <span>01001001</span> <span>00100111</span> <span>01001101</span> <span>00100000</span>
+          <span>01010011</span> <span>01001111</span> <span>01010010</span> <span>01010010</span> <span>01011001</span>
+        </p>
+        <h1>Every bit of me<br /><span>is sorry.</span></h1>
+        <p class="subtitle">
+          I built this out of <strong>0s and 1s</strong> because words alone weren't enough to show you
+          that you're on my mind in every single detail. Move your cursor or finger over your portrait,
+          and please scroll down when you're ready.
+        </p>
+        <div class="hero-actions">
+          <a href="#confessions" class="btn btn-primary">Read what I need to say</a>
+          <button type="button" class="btn btn-ghost" id="replay-btn">Replay decode</button>
+        </div>
+      </div>
+
+      <div class="portrait-stage">
+        <div class="portrait-frame">
+          <canvas id="portrait-canvas" aria-label="Binary 0 and 1 portrait"></canvas>
+          <div class="portrait-badge" id="decode-status">Decoding 0s &amp; 1s...</div>
+        </div>
+        <div class="portrait-controls">
+          <button type="button" class="chip active" data-mode="warm" id="mode-warm">Warm Portrait</button>
+          <button type="button" class="chip" data-mode="pure" id="mode-pure">Pure 0 / 1 Bits</button>
+          <button type="button" class="chip" id="download-btn">Save PNG</button>
+        </div>
+        <p class="portrait-caption">
+          Each <code>0</code> and <code>1</code> in this image encodes: <em>"I'm sorry, I need you in my life."</em>
+        </p>
+      </div>
+    </section>
+
+    <!-- ACT 2: OWNING UP WITHOUT EXCUSES -->
+    <section class="section" id="confessions">
+      <div class="section-header">
+        <p class="section-tag">01 / No Excuses</p>
+        <h2>What I did wrong</h2>
+        <p class="section-desc">
+          I don't want to brush past anything or ask you to just forget. Tap each card to read what I owe you an apology for.
+        </p>
+        <div class="progress-pill" id="ack-counter">0 of 4 opened</div>
+      </div>
+
+      <div class="cards-grid">
+        <article class="confession-card" tabindex="0" role="button" aria-expanded="false">
+          <div class="card-front">
+            <span class="card-num">01</span>
+            <h3>I didn't give you my time</h3>
+            <span class="tap-hint">Tap to read</span>
+          </div>
+          <div class="card-back">
+            <p>
+              You deserved my presence, my undivided attention, and to feel like a priority in my life —
+              not someone waiting for whatever leftover time I had. I'm deeply sorry for making you feel alone while you were with me.
+            </p>
+          </div>
+        </article>
+
+        <article class="confession-card" tabindex="0" role="button" aria-expanded="false">
+          <div class="card-front">
+            <span class="card-num">02</span>
+            <h3>I was rude to you</h3>
+            <span class="tap-hint">Tap to read</span>
+          </div>
+          <div class="card-back">
+            <p>
+              My tone, my impatience, and the careless way I spoke to you were unfair and hurtful.
+              You never deserved sharpness or attitude from the person who is supposed to be your safe place.
+            </p>
+          </div>
+        </article>
+
+        <article class="confession-card" tabindex="0" role="button" aria-expanded="false">
+          <div class="card-front">
+            <span class="card-num">03</span>
+            <h3>I mistreated you</h3>
+            <span class="tap-hint">Tap to read</span>
+          </div>
+          <div class="card-back">
+            <p>
+              There is no justification for how I treated you. You showed me patience and care, and I
+              responded in ways I'm genuinely ashamed of. You deserved so much better from me.
+            </p>
+          </div>
+        </article>
+
+        <article class="confession-card" tabindex="0" role="button" aria-expanded="false">
+          <div class="card-front">
+            <span class="card-num">04</span>
+            <h3>I didn't value you</h3>
+            <span class="tap-hint">Tap to read</span>
+          </div>
+          <div class="card-back">
+            <p>
+              I took your love, your effort, and your presence in my life for granted. Losing your warmth
+              made me realize how irreplaceable you are — and how blind I was to what I had right in front of me.
+            </p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ACT 3: WHAT CHANGES GOING FORWARD -->
+    <section class="section" id="promises">
+      <div class="section-header">
+        <p class="section-tag">02 / Not Just Words</p>
+        <h2>What I'm committed to changing</h2>
+        <p class="section-desc">
+          An apology without change means nothing. Here is what I'm holding myself to, every single day.
+        </p>
+      </div>
+
+      <div class="promises-list">
+        <div class="promise-item">
+          <div class="promise-icon">01</div>
+          <div class="promise-body">
+            <h3>Making time for you, deliberately</h3>
+            <p>You will never have to beg for my attention or wonder where you stand. You come first.</p>
+          </div>
+        </div>
+        <div class="promise-item">
+          <div class="promise-icon">02</div>
+          <div class="promise-body">
+            <h3>Gentleness before ego</h3>
+            <p>Even on hard days, I will pause, breathe, and speak to you with respect and care — never rudeness.</p>
+          </div>
+        </div>
+        <div class="promise-item">
+          <div class="promise-icon">03</div>
+          <div class="promise-body">
+            <h3>Listening to understand, not to defend</h3>
+            <p>When something hurts you, your feelings matter more than my pride. I will hear you out.</p>
+          </div>
+        </div>
+        <div class="promise-item">
+          <div class="promise-icon">04</div>
+          <div class="promise-body">
+            <h3>Never taking you for granted again</h3>
+            <p>Valuing you in the small everyday moments, not only when I'm afraid of losing you.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ACT 4: THE LETTER -->
+    <section class="section letter-section" id="letter">
+      <div class="letter-card">
+        <p class="section-tag">03 / From My Heart</p>
+        <h2>I can't imagine my life without you</h2>
+        <div class="letter-body">
+          <p>
+            I know I messed up, and I don't expect a website or a single message to erase the hurt I caused.
+            If you're angry, hurt, or tired of my mistakes, you have every right to feel that way.
+          </p>
+          <p>
+            I just need you to know the truth: I want you in my life. Everything feels quieter, emptier,
+            and heavier without you in it. I don't want a life where I'm not beside you, learning how to
+            love you the way you actually deserve to be loved.
+          </p>
+          <p>
+            Please give me one honest chance to prove through my actions — not just my words — that I can
+            be the partner who values you, protects your peace, and treats you with the love you've always deserved.
+          </p>
+        </div>
+        <p class="letter-sign">— Yours, truly sorry</p>
+      </div>
+    </section>
+
+    <!-- ACT 5: HER RESPONSE -->
+    <section class="section response-section" id="reply">
+      <div class="section-header">
+        <p class="section-tag">04 / Your Pace</p>
+        <h2>How are you feeling right now?</h2>
+        <p class="section-desc">
+          No pressure at all. Take all the time you need — or tap whichever feels most true to you.
+        </p>
+      </div>
+
+      <div class="response-options">
+        <button type="button" class="response-btn" data-choice="talk">
+          <span class="resp-title">I hear you. Let's talk.</span>
+          <span class="resp-sub">I'm willing to hear you out</span>
+        </button>
+        <button type="button" class="response-btn" data-choice="time">
+          <span class="resp-title">I need a little more time.</span>
+          <span class="resp-sub">I read this, but I'm not ready yet</span>
+        </button>
+      </div>
+
+      <div class="response-feedback" id="response-feedback" hidden>
+        <p id="feedback-message"></p>
+        <div class="reply-box">
+          <label for="custom-note">Want to say something back? (optional)</label>
+          <textarea
+            id="custom-note"
+            rows="3"
+            placeholder="Write whatever is on your mind..."
+          ></textarea>
+          <div class="reply-actions">
+            <button type="button" class="btn btn-primary" id="send-reply-btn">Send response</button>
+            <button type="button" class="btn btn-ghost" id="copy-reply-btn">Copy message</button>
+            <span class="copy-status" id="copy-status"></span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Made with every <code>0</code> and <code>1</code> just for you.</p>
+  </footer>
+
+  <script src="./portrait-data.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>
